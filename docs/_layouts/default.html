@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:type" content="article">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --link: #0b5cad;
+      --rule: #d8dee4;
+      --code-bg: #f3f5f7;
+      --table-stripe: #f6f8fa;
+      --figure-bg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --text: #e6e8eb;
+        --muted: #9aa4af;
+        --link: #6cb0f5;
+        --rule: #2b3138;
+        --code-bg: #1a1e24;
+        --table-stripe: #161a20;
+        --figure-bg: #ffffff;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 16px 80px; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; }
+    h2 { font-size: 1.45rem; line-height: 1.3; margin: 2.4em 0 0.6em; padding-top: 0.4em; border-top: 1px solid var(--rule); }
+    p, ul, ol { margin: 0 0 1.1em; }
+    li { margin: 0.35em 0; }
+    a { color: var(--link); text-underline-offset: 2px; }
+    hr { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
+    em { color: inherit; }
+    /* Figures: the plots have white backgrounds, so keep them on white in dark mode too. */
+    p > img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 1.6em 0 0.5em;
+      background: var(--figure-bg);
+      border-radius: 6px;
+      padding: 8px;
+    }
+    p:has(> img) + p > em:only-child { display: block; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+    table {
+      display: block;
+      overflow-x: auto;
+      border-collapse: collapse;
+      margin: 0 0 1.4em;
+      font-size: 0.95rem;
+      font-variant-numeric: tabular-nums;
+    }
+    th, td { padding: 6px 14px; border-bottom: 1px solid var(--rule); text-align: right; white-space: nowrap; }
+    th:first-child, td:first-child { text-align: left; }
+    thead th { border-bottom: 2px solid var(--rule); }
+    tbody tr:nth-child(even) { background: var(--table-stripe); }
+    code { font: 0.88em/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 4px; }
+    pre { background: var(--code-bg); padding: 14px 16px; border-radius: 6px; overflow-x: auto; }
+    pre code { background: none; padding: 0; }
+    footer { margin-top: 3em; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    {{ content }}
+    <footer>
+      <a href="https://github.com/kenzhengjk/PEAR_ReCAP">Code on GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -2,6 +2,8 @@
 
 Code for **"Measure the Error, Then Spend Compute: Probed Routing and Residual Reuse for Sparse Video Attention"**.
 
+Blog post: [kenzhengjk.github.io/PEAR_ReCAP](https://kenzhengjk.github.io/PEAR_ReCAP/) (source in `docs/`).
+
 Two training-free sparse attention methods for video diffusion transformers (Wan2.1-T2V-14B and
 HunyuanVideo-T2V-13B), compared against SVG-EAR:
 
@@ -36,6 +38,7 @@ summarize.py               per-clip table (Table 4) and means (Table 1)
 scripts/                   wan.sh, hunyuan.sh (per-method settings), run_main.sh, run_ablation_pear.sh
 prompts/                   1-4: the four evaluation prompts (Appendix D); dev_1, dev_2: development clips
 tests/                     kernel, algorithm and model-level tests
+docs/                      blog post (GitHub Pages site: index.md, layout, figures)
 ```
 
 ## Installation

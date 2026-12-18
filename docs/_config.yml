@@ -1,0 +1,12 @@
+# GitHub Pages site for the blog post (Settings -> Pages -> Deploy from branch: master, folder: /docs).
+title: "PEAR and ReCAP"
+description: "Faster video generation with measured sparse attention: probed routing and residual reuse for video diffusion transformers."
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
