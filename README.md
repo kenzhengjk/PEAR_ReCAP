@@ -65,7 +65,7 @@ cd ..
 pip install flashinfer-python==0.2.10
 
 # 3. This repository needs no installation; run everything from its root.
-cd PEAR_ReCAP_Code
+cd PEAR_ReCAP
 ```
 
 ## Generating videos
